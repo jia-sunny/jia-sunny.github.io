@@ -1,0 +1,9 @@
+---
+title: "Exploring Gaze Dynamics in VR Film Education: Gender, Avatar, and the Shift Between Male and Female Perspectives"
+collection: publications
+excerpt: 'An empirical study examining how gender and avatar representation influence gaze behavior and perspective shifts in VR-based film education.'
+date: 2025-10-08
+venue: 'IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2025), October 8–12, 2025, Daejeon, South Korea.'
+paperurl: ''
+citation: 'Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Pan Hui, Huamin Qu, Wai Tong*, and Xian Xu*. 2025. Exploring Gaze Dynamics in VR Film Education: Gender, Avatar, and the Shift Between Male and Female Perspectives. In: Proceedings of the IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2025), October 8–12, 2025, Daejeon, South Korea.'
+---
